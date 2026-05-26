@@ -1,0 +1,25 @@
+[debug] [2025-12-24T01:07:53.375Z] ----------------------------------------------------------------------
+[debug] [2025-12-24T01:07:53.382Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Acer\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:create ios weddingplannerrajasehari (ios) --bundle-id=com.example.weddingPlanner --json --project=wedding-planner-app-c96a5
+[debug] [2025-12-24T01:07:53.384Z] CLI Version:   15.1.0
+[debug] [2025-12-24T01:07:53.384Z] Platform:      win32
+[debug] [2025-12-24T01:07:53.384Z] Node Version:  v22.17.0
+[debug] [2025-12-24T01:07:53.385Z] Time:          Wed Dec 24 2025 09:07:53 GMT+0800 (Malaysia Time)
+[debug] [2025-12-24T01:07:53.385Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-12-24T01:07:53.805Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-24T01:07:53.811Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-24T01:07:53.811Z] > authorizing via signed-in user (breenahany02@gmail.com)
+[info] Create your IOS app in project wedding-planner-app-c96a5:
+[debug] [2025-12-24T01:07:53.817Z] Checked if tokens are valid: true, expires at: 1766541870220
+[debug] [2025-12-24T01:07:53.817Z] Checked if tokens are valid: true, expires at: 1766541870220
+[debug] [2025-12-24T01:07:53.819Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/wedding-planner-app-c96a5/iosApps [none]
+[debug] [2025-12-24T01:07:53.819Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/wedding-planner-app-c96a5/iosApps {"displayName":"weddingplannerrajasehari (ios)","bundleId":"com.example.weddingPlanner"}
+[debug] [2025-12-24T01:07:54.869Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/wedding-planner-app-c96a5/iosApps 409
+[debug] [2025-12-24T01:07:54.869Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/wedding-planner-app-c96a5/iosApps {"error":{"code":409,"message":"Requested entity already exists","status":"ALREADY_EXISTS"}}
+[debug] [2025-12-24T01:07:54.871Z] Request to https://firebase.googleapis.com/v1beta1/projects/wedding-planner-app-c96a5/iosApps had HTTP Error: 409, Requested entity already exists
+[debug] [2025-12-24T01:07:54.874Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/wedding-planner-app-c96a5/iosApps had HTTP Error: 409, Requested entity already exists
+    at responseToError (C:\Users\Acer\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\Acer\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:322:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to create iOS app for project wedding-planner-app-c96a5. See firebase-debug.log for more info.
